@@ -1,0 +1,176 @@
+@font-face {
+    font-family: 'titleFont';
+    src: url('./fonts/berkshireswash-regular-webfont.woff');
+}
+@font-face {
+    font-family: 'bodyFont';
+    src: url('./fonts/ComicRelief-webfont.woff');
+}
+
+:root {
+    background-color: #e5d2b8;
+    opacity: .95;
+    font-family: 'bodyFont';
+}
+
+.container {
+    display: grid;
+    grid-template-rows: 20vh 1fr;
+    grid-gap: 7ch;
+    justify-content: center;
+}
+.header {
+    display: flex;
+    flex-wrap: wrap;
+}
+.header > h1 {
+    flex-basis: 100%;
+    font-family: 'titleFont';
+    font-size: 3rem;
+    color: #4c3019;
+}
+.header > h1 > svg {
+    position: relative;
+    top: .5ch;
+    right: 1ch;
+    height: 8vh;
+    width: 24%;
+}
+#addBtn {
+    flex-basis: 20ch;
+    height: 4ch;
+    border-radius: .6rem;
+    border: none;
+    background-color: #4c3019;
+    color: #e5d2b8;
+}
+#addBtn:hover, #addBtn:focus {
+    background-color: #814414;
+}
+#addBtn:active {
+    transform: scale(.89);
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 3ch;
+    width: 100%;
+    justify-content: center;
+    /* align-items: center; */
+}
+.content > div {
+    position: relative;
+    max-width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 2ch;
+    border: none;
+    border-radius: 1rem;
+    background-color: #d2ab80;
+    color: #4c3019;
+    padding: .5rem;
+}
+.content > div > h3 {
+    flex-basis: 40%;
+    font-family: 'titleFont';
+    font-size: 1.6rem;
+    position: relative;
+    bottom: 1ch;
+}
+.content > div > p {
+    flex-basis: 13%;
+}
+.content > div > ul {
+    flex-basis: 78%;
+    position: relative;
+    left: 2%;
+    font-size: .9rem;
+}
+.content > div > input {
+    background-color: #e5d2b8;
+    border-radius: .5rem;
+    border: none;
+    height: 3ch;
+    flex-basis: 20%;
+}
+.content > div > input::placeholder {
+    position: relative;
+    left: 4ch;
+    color: #814414;
+}
+.content > div > button {
+    background-color: #e5d2b8;
+    border: 2px #e5d2b8 solid;
+    border-radius: 5px;
+}
+.content > div > .description {
+    flex-basis: 85%;
+}
+.divClose {
+    position: absolute;
+    color: #e51a4c;
+    top: 2ch;
+    right: 2ch;
+}
+.divClose:hover {
+    border: none;
+    height: 4ch;
+    width: 4ch;
+    opacity: .7;
+}
+.taskComplete {
+    position: absolute;
+    color: #32cd32;
+    top: 2ch;
+    right: 6ch;
+}
+.taskComplete:hover {
+    border: none;
+    height: 4ch;
+    width: 4ch;
+    opacity: .7;
+}
+.miniTaskAddBtn {
+    flex-basis: 5ch;
+    color: #814414;
+    position: relative;
+    right: 1ch;
+}
+.miniTaskAddBtn:hover {
+    background-color: #814414;
+    opacity: .7;
+}
+button {
+    font-family: 'bodyFont';
+}
+button:hover {
+    cursor: pointer;
+}
+dialog {
+    max-width: 55ch;
+    background-color: #d2ab80;
+    color: #4c3019;
+    border-radius: 1rem;
+    border: none;
+}
+dialog #description {
+    width: 93%;
+    height: 5ch;
+}
+dialog input {
+    background-color: #e5d2b8;
+    border: none;
+    border-radius: .3rem;
+    margin: 1ch;
+}
+dialog button {
+    position: relative;
+    background-color: #e5d2b8;
+    border-radius: 5px;
+    left: 30%;
+}
+dialog::backdrop {
+    background-color: rgb(0, 0, 0, .3);
+    backdrop-filter: blur(3px);
+}
